@@ -1,0 +1,16 @@
+# 部署前本地备料清单（示例）
+#
+# 格式：<md5>  <期望字节数>  <文件路径>
+#   - 三列之间用空格分隔，路径可以带空格（第三段整段视为路径）
+#   - 以 # 开头的行是注释
+#
+# 用法：复制本文件为 manifest.txt，把下面几行换成你自己文件的实测值
+#      （md5 用 Get-FileHash -Algorithm MD5 或 md5sum 算）
+#
+# 示例（哈希是假的，仅示范格式）：
+
+00000000000000000000000000000000     6344  ./docker/Dockerfile.srvpro-alpine
+11111111111111111111111111111111  2074696  ./packages/scripts-pack.tar.gz
+22222222222222222222222222222222    45360  ./packages/lflist-pack.tar.gz
+33333333333333333333333333333333 13709750  ./packages/client-script.zip
+44444444444444444444444444444444   684757  ./packages/lflist-client.conf
